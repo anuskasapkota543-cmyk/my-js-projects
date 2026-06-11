@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Circumference of Circle</title>
+</head>
+
+<body>
+
+    <h2>Circumference of a Circle Calculator</h2>
+
+    <script>
+        // Declare variables
+        let radius;
+        let circumference;
+        const PI = 3.1416;
+
+        // Take input from user
+        radius = parseFloat(prompt("Enter the radius of the circle:"));
+
+        // Calculate circumference
+        circumference = 2 * PI * radius;
+
+        // Display result
+        document.write("Radius of Circle: " + radius + "<br>");
+        document.write("Circumference of Circle: " + circumference.toFixed(2));
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication Table Using Prompt</title>
+</head>
+
+<body>
+
+    <h2>Multiplication Table Generator</h2>
+
+    <script>
+        // Declare variables
+        let number;
+        let i;
+
+        // Take input from user using prompt
+        number = parseInt(prompt("Enter a number to generate its multiplication table:"));
+
+        // Display heading
+        document.write("<h3>Multiplication Table of " + number + "</h3>");
+
+        // Loop to generate multiplication table
+        for (i = 1; i <= 10; i++) {
+            document.write(number + " x " + i + " = " + (number * i) + "<br>");
+        }
+    </script>
+
+</body>
+</html>
